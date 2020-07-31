@@ -1,5 +1,12 @@
 
-* [Angular CLI v10でPWAを作ってみよう!](https://qiita.com/puku0x/items/a6db78cc67d1eb960384)
+### [Angular CLI v10でPWAを作ってみよう!](https://qiita.com/puku0x/items/a6db78cc67d1eb960384)
+
+* App Shellを組み込み, ビルド, ブラウザで表示
+```
+$ ng g app-shell --client-project=rules
+$ ng run rules:app-shell --configuration=production
+$ npx node-static ./dist/rules/browser --spa --port=9000
+```
 
 ### httpsを使ってローカルでテストする
 
